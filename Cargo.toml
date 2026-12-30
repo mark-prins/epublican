@@ -1,0 +1,15 @@
+[package]
+name = "epublican"
+version = "0.1.0"
+edition = "2024"
+description = "Fix and upgrade every EPUB in a folder, in place, with epublift and calibre"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+clap = { version = "4", features = ["derive", "env"] }
+ctrlc = "3"
+libc = "0.2"
+serde_json = "1"
+tempfile = "3"
+walkdir = "2"
+zip = { version = "2", default-features = false, features = ["deflate"] }
